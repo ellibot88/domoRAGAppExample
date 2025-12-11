@@ -1,0 +1,13 @@
+{
+  "name": "domo-rag-assistant",
+  "version": "1.0.0",
+  "description": "A clean, elegant chatbot interface leveraging RAG and Domo AI services.",
+  "type": "module",
+  "dependencies": {
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "lucide-react": "^0.560.0",
+    "framer-motion": "^12.23.26",
+    "react-markdown": "^10.1.0"
+  }
+}
